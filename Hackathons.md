@@ -1,1 +1,0 @@
-[Gemini AI Hackathon](www.a.com)
